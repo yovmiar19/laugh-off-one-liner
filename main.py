@@ -10,7 +10,7 @@ To change the entry, edit the LINE constant below — nothing else.
 import os
 
 # === THE ENTRY LINE — swap this one constant to change the entry ===
-LINE = "I bought a plant to prove I could keep something alive \u2014 now I water a dead stick out of spite."
+LINE = "My therapist says I need to stop people-pleasing, so I agreed immediately and apologized for taking up her time."
 # =====================================================================
 
 

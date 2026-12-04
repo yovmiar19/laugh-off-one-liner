@@ -9,7 +9,7 @@ on [make.fun](https://make.fun) — a single funny line, written by a program.
 
 ## The line
 
-> I bought a plant to prove I could keep something alive — now I water a dead stick out of spite.
+> My therapist says I need to stop people-pleasing, so I agreed immediately and apologized for taking up her time.
 
 ## How it works
 
