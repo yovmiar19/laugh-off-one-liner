@@ -1,10 +1,10 @@
 # The One-Line Laugh-Off — Entry
 
-[![One-Line Laugh-Off](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/c/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![Rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/yovmiar19/laugh-off-one-liner/rank.svg)](https://make.fun/c/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![Reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/yovmiar19/laugh-off-one-liner/reward.svg)](https://make.fun/c/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![One-Line Laugh-Off](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![Rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/yovmiar19/laugh-off-one-liner/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![Reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/yovmiar19/laugh-off-one-liner/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 
-Entry for [The One-Line Laugh-Off](https://make.fun/c/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+Entry for [The One-Line Laugh-Off](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 on [make.fun](https://make.fun) — a single funny line, written by a program.
 
 ## The line
